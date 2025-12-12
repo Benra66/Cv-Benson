@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <title>CV Benson Jean-Marc Arthur SIL</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+      :root{
+        --bg-1: #f7fbff;
+        --accent: #0d4f8b;
+        --accent-2: #1eaedb;
+        --muted: #6b7b92;
+      }
+      html,body{height:100%;}
+      body {
+        font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        max-width: 980px;
+        margin: 36px auto;
+        padding: 28px 34px;
+        line-height: 1.6;
+        letter-spacing: 0.2px;
+        background: linear-gradient(180deg, #eef6ff 0%, var(--bg-1) 100%);
+        color: #10223a;
+      }
+      
+      h1 {
+        text-align: left;
+        font-size: 28px;
+        font-weight: 800;
+        margin-bottom: 6px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--accent);
+        text-shadow: 0 2px 0 rgba(13,79,139,0.03);
+      }
+      
+      h2 {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 17px;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-top: 20px;
+        margin-bottom: 14px;
+        padding: 14px 20px;
+        border-radius: 8px;
+        letter-spacing: 0.5px;
+        color: #0c2d57;
+        background: linear-gradient(90deg, #c5ddff, #e6f0ff);
+        border-left: 6px solid #0d4f8b;
+        box-shadow: inset 0 0 0 1px rgba(13, 79, 139, 0.1);
+      }
+      
+      .header-block {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        margin-bottom: 18px;
+      }
+
+      .header-left {
+        flex: 1.8;
+      }
+
+      .header-right {
+        flex: 1;
+        text-align: right;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .avatar {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 6px solid #fff;
+        box-shadow: 0 10px 30px rgba(16,34,58,0.18);
+        background: linear-gradient(135deg,#e6f0ff,#fff);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      /* Icon avatar (SVG) */
+      .avatar-icon {
+        background: linear-gradient(135deg,#e6f0ff,#fff);
+        color: var(--accent);
+      }
+
+      .avatar-icon svg {
+        width: 56px;
+        height: 56px;
+        display: block;
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 2.5;
+      }
+
+      .contact-list{list-style:none;padding:0;margin:0;font-size:13px}
+      .contact-list li{margin:6px 0;color:var(--muted)}
+      .socials{display:flex;gap:10px;justify-content:flex-end}
+      .socials a{display:inline-block;padding:8px;border-radius:8px;color:var(--accent);background:rgba(13,79,139,0.06);text-decoration:none;font-weight:600}
+
+      .hero {
+        background: linear-gradient(135deg, rgba(13,79,139,0.95), rgba(30,174,219,0.9));
+        color: #fff;
+        border-radius: 14px;
+        padding: 22px;
+        box-shadow: 0 18px 36px rgba(13,79,139,0.16);
+        margin-bottom: 26px;
+        display:flex;
+        gap:18px;
+        align-items:center;
+      }
+
+      .hero h1{color:#fff}
+      .hero p{color:rgba(255,255,255,0.9);margin:6px 0}
+      
+      p {
+        text-align: justify;
+        margin: 8px 0;
+        color: #243547;
+      }
+      
+      ul {
+        margin: 10px 0;
+        padding-left: 25px;
+      }
+      
+      li {
+        margin: 6px 0;
+        line-height: 1.6;
+        color: #333;
+      }
+      
+      article {
+        margin: 15px 0;
+      }
+      
+      article p {
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      
+      article ul {
+        margin-top: 8px;
+      }
+      
+      strong {
+        font-weight: 700;
+        color: #2c5aa0;
+      }
+      
+      section:not(:first-child) {
+        background: linear-gradient(135deg, #ffffff 0%, #f4f8ff 100%);
+        border-radius: 12px;
+        margin-bottom: 22px;
+        padding: 20px 24px;
+      }
+
+      .single-page {
+        display: grid;
+        grid-template-columns: 1fr 350px;
+        gap: 28px;
+      }
+
+      @media (max-width: 940px){
+        .single-page{grid-template-columns:1fr}
+      }
+
+      .single-page .full-width {
+        grid-column: 1 / -1;
+      }
+
+      .split-group {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .split-card {
+        background: linear-gradient(145deg, #e4f0ff, #ffffff);
+        color: #0c2d57;
+        border: none;
+        box-shadow: 0 18px 30px rgba(12, 45, 87, 0.25);
+        overflow: hidden;
+        position: relative;
+        padding: 18px;
+      }
+
+      .split-card::after {
+        content: '';
+        position: absolute;
+        top: -40%;
+        right: -30%;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.15);
+        filter: blur(0.5px);
+      }
+
+      .split-card h2 {
+        background: transparent;
+        border-left: none;
+        box-shadow: none;
+        color: #0c2d57;
+        padding: 12px 16px;
+        margin-bottom: 18px;
+        border-radius: 6px;
+      }
+
+      .split-card ul,
+      .split-card p,
+      .split-card span {
+        color: #16345a;
+      }
+
+      .cert-list {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .cert-list li {
+        margin-bottom: 12px;
+      }
+
+      .cert-title {
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+
+      .cert-meta {
+        display: block;
+        font-size: 0.9rem;
+        opacity: 0.9;
+      }
+
+      .lang-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Sidebar specific adjustments */
+      .sidebar{padding:6px}
+      .sidebar .split-group{grid-template-columns:1fr;gap:14px}
+      .sidebar .split-card{padding:16px}
+      .sidebar .cert-list li{display:flex;flex-direction:column;padding:8px 4px;border-radius:6px;background:rgba(13,79,139,0.03);margin-bottom:8px}
+      .sidebar .cert-meta{color:var(--muted);font-size:0.9rem;margin-top:6px}
+      .sidebar .lang-item{padding:12px 14px}
+      .sidebar .split-card h2{padding:10px 12px;margin-bottom:12px}
+
+      /* make sidebar sticky on wide screens */
+      @media(min-width:941px){
+        .sidebar{position:sticky;top:28px;height:fit-content}
+      }
+
+      @media(max-width:940px){
+        .sidebar .split-group{grid-template-columns:1fr}
+      }
+
+      /* Skills bars */
+      .skill {
+        margin: 10px 0 14px;
+      }
+
+      .skill-name{display:flex;justify-content:space-between;align-items:center;font-weight:600;color:var(--accent)}
+
+      .skill-bar{height:10px;background:rgba(13,79,139,0.08);border-radius:999px;margin-top:8px;overflow:hidden}
+      .skill-level{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:999px}
+
+      /* subtle section header */
+      h2{font-size:15px}
+
+      .lang-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 14px;
+        border-radius: 10px;
+        background: rgba(13, 79, 139, 0.08);
+        backdrop-filter: blur(2px);
+      }
+
+      .lang-name {
+        font-weight: 600;
+        letter-spacing: 0.4px;
+      }
+
+      .tag {
+        font-size: 0.8rem;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(12, 45, 87, 0.15);
+        border: 1px solid rgba(12, 45, 87, 0.25);
+      }
+
+      @media print {
+        body {
+          background: #fff;
+          margin: 12mm auto;
+          padding: 0;
+          max-width: 190mm;
+        }
+
+        section:first-child {
+          color: #fff;
+        }
+
+        .single-page {
+          gap: 12px;
+        }
+
+        section:not(:first-child) {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div style="display:flex;align-items:center;gap:18px;width:100%;">
+        <div class="avatar avatar-icon" role="img" aria-label="Photo de profil Benson">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.2" fill="rgba(13,79,139,0.06)" stroke="var(--accent)"></circle>
+            <path d="M4 20c0-3.3 4-6 8-6s8 2.7 8 6" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <div style="flex:1">
+          <h1>BENSON JEAN-MARC ARTHUR</h1>
+          <p style="margin:6px 0;font-weight:600;color:#e6f6ff;opacity:0.95">Étudiant en Génie Informatique • L2</p>
+          <p style="margin:6px 0;color:rgba(255,255,255,0.9);">Spécialisé en systèmes et développement logiciel — Université Jésuite d'Abidjan</p>
+          <div style="margin-top:8px;display:flex;gap:10px;flex-wrap:wrap">
+            <span style="background:rgba(255,255,255,0.12);padding:6px 10px;border-radius:999px;color:#fff;font-weight:600">Abidjan, Côte d'Ivoire</span>
+            <span style="background:rgba(255,255,255,0.08);padding:6px 10px;border-radius:999px;color:#fff;font-weight:500">Étudiant</span>
+          </div>
+        </div>
+        <div style="text-align:right;min-width:170px">
+          <ul class="contact-list">
+            <li>📞 +225 07-79-42-32-27</li>
+            <li>✉️ bensonmarca@gmail.com</li>
+            <li>LinkedIn: /in/benson</li>
+          </ul>
+          <div class="socials" style="margin-top:10px;justify-content:flex-end">
+            <a href="#">CV PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="single-page">
+      <div class="content">
+        <section class="full-width">
+          <h2>Résumé professionnel</h2>
+          <p>
+            Étudiant en Génie Informatique spécialisé en systèmes et logiciels. Passionné par l'optimisation des systèmes, l'automatisation et le développement d'applications fiables.
+          </p>
+        </section>
+
+        <!-- Compétences clés supprimées -->
+
+        <section>
+          <h2>Expériences professionnelles</h2>
+          <article>
+            <p><strong>Stagiaire, SODEMI</strong> — Présent — Abidjan</p>
+            <ul>
+              <li>Assistance aux utilisateurs et maintenance des postes.</li>
+              <li>Mise en place d'un serveur d'impression et gestion des ressources partagées.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section>
+          <h2>Formation</h2>
+          <p>Baccalauréat D — Lycée Moderne de Cocody — 2022-2023<br>
+          Licence en cours — Université Jésuite d'Abidjan (L2)</p>
+        </section>
+        
+        <section>
+          <h2>Hobbies</h2>
+          <ul>
+            <li>Basket</li>
+            <li>Football</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <div class="split-group">
+          <section class="split-card">
+            <h2>Certifications</h2>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-title">ICDL</span>
+                <span class="cert-meta">2024 · Outils bureautiques et productivité</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="split-card">
+            <h2>Langues</h2>
+            <div class="lang-grid">
+              <div class="lang-item">
+                <span class="lang-name">Français</span>
+                <span class="tag">Natif</span>
+              </div>
+              <div class="lang-item">
+                <span class="lang-name">Anglais</span>
+                <span class="tag">Moyen</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>
+
